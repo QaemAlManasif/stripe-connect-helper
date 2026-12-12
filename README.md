@@ -27,4 +27,4 @@ Settings > Apps > Installed apps > **Stripe Connect Helper** > Uninstall. Its da
 
 ## Support
 
-https://qaemdev.com/guides/stripe-connect-setup
+[Setup guide](SETUP.md)
