@@ -1,5 +1,7 @@
 # Set up Stripe Connect with the Stripe Connect Helper
 
+> The latest version of this guide is at **[qaemdev.com/guides/stripe-connect-setup](https://qaemdev.com/guides/stripe-connect-setup)**.
+
 Stripe Connect shows your Stripe sales on the XENEON EDGE: revenue today, this week and this month, new sales as they happen, MRR and subscriptions, your balance and next payout. It reads your account with a **restricted key** that you make in Stripe and set to **Read only**. You paste the key once, and that's the whole setup.
 
 Widgets you imported before the helpers came out may still say **Qaem Hub** in their messages; they mean this helper.
